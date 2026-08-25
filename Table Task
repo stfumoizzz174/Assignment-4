@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+
+   
+    <table border="4" cellpadding="8" cellspacing="2" width="600">
+       <thead>
+          <tr bgcolor="Sky blue"> 
+            <th>Device</th>
+            <th>Brand </th>
+            <th colspan="2">Specifications</th>
+        </tr>
+    
+         <tr>
+            <th></th>
+            <th></th>
+            <th>Model</th>
+            <th>Storage</th>
+            
+        </tr>
+
+       </thead>
+
+       <tbody>
+             <tr>
+                
+                
+                <td rowspan="4">Smartphone</td>
+                <td rowspan="4">Apple</td>
+                <td>iPhone 12 Pro</td>
+                <td>256GB</td>
+            </tr>
+            <tr>
+                <td>iPhone SE</td>
+                <td>128GB</td>
+
+
+
+            </tr>
+        </tbody>
+      
+        <tfoot>
+            <tr>
+                <td>Laptop</td>
+                <td>HP</td>
+                <td colspan="2">15.6" Display</td>
+            </tr>
+            <tr>
+                <td>Tablet</td>
+                <td>Samsung</td>
+                <td colspan="2">10.5" Display</td>
+
+
+
+            </tr>
+
+
+
+
+
+        </tfoot>
+
+
+
+
+
+
+
+
+
+
+
+    </table>
+     </center>
+</body>
+</html>
